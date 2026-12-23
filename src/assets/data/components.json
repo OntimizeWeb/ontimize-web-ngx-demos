@@ -117,7 +117,6 @@
     "url": "https://try.imatia.com/ontimizeweb/v18/charts/",
     "github": "https://github.com/OntimizeWeb/ontimize-web-ngx-charts",
     "action": "Explore",
-    "hidden": true,
     "version": 18
   },
   {
@@ -130,7 +129,6 @@
     "url": "https://try.imatia.com/ontimizeweb/v18/map/",
     "github": "https://github.com/OntimizeWeb/ontimize-web-ngx-map",
     "action": "Explore",
-    "hidden": true,
     "version": 18
   },
   {
